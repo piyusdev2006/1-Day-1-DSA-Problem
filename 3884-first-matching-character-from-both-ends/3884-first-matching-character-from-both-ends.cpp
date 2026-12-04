@@ -1,0 +1,13 @@
+class Solution {
+public:
+    int firstMatchingIndex(string s) {
+        int n = s.size();
+        for (int i = 0; i < (n + 1) / 2; i++) {
+            if (s[i] ==
+                s[n - 1 - i]) { // the condition itself given in the question
+                return i;
+            }
+        }
+        return -1;
+    }
+};
