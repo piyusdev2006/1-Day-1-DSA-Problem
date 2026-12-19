@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/piyusdev2006/problem_solving/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/piyusdev2006/problem_solving/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/piyusdev2006/problem_solving/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/piyusdev2006/problem_solving/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/piyusdev2006/problem_solving/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/piyusdev2006/problem_solving/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/piyusdev2006/problem_solving/tree/master/0229-majority-element-ii) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/piyusdev2006/problem_solving/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/piyusdev2006/problem_solving/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/piyusdev2006/problem_solving/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/piyusdev2006/problem_solving/tree/master/0200-number-of-islands) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/piyusdev2006/problem_solving/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0835-image-overlap](https://github.com/piyusdev2006/problem_solving/tree/master/0835-image-overlap) |
 | [1992-find-all-groups-of-farmland](https://github.com/piyusdev2006/problem_solving/tree/master/1992-find-all-groups-of-farmland) |
@@ -575,6 +577,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/piyusdev2006/problem_solving/tree/master/0200-number-of-islands) |
 | [1202-smallest-string-with-swaps](https://github.com/piyusdev2006/problem_solving/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/piyusdev2006/problem_solving/tree/master/2076-process-restricted-friend-requests) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/piyusdev2006/problem_solving/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -582,6 +585,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/piyusdev2006/problem_solving/tree/master/0200-number-of-islands) |
 | [1080-insufficient-nodes-in-root-to-leaf-paths](https://github.com/piyusdev2006/problem_solving/tree/master/1080-insufficient-nodes-in-root-to-leaf-paths) |
 | [1110-delete-nodes-and-return-forest](https://github.com/piyusdev2006/problem_solving/tree/master/1110-delete-nodes-and-return-forest) |
 | [1202-smallest-string-with-swaps](https://github.com/piyusdev2006/problem_solving/tree/master/1202-smallest-string-with-swaps) |
@@ -595,6 +599,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/piyusdev2006/problem_solving/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/piyusdev2006/problem_solving/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/piyusdev2006/problem_solving/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/piyusdev2006/problem_solving/tree/master/1202-smallest-string-with-swaps) |
