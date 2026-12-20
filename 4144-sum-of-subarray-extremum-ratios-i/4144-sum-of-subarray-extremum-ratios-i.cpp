@@ -4,11 +4,11 @@ public:
         int n = nums.size();
         double totalSum = 0.0;
 
-        for (int i = 0; i < n; ++i) {
+        for (int i = 0; i < n; i++) {
             int mx = nums[i];
             int mn = nums[i];
 
-            for (int j = i; j < n; ++j) {
+            for (int j = i; j < n; j++) {
                 mx = max(mx, nums[j]);
                 mn = min(mn, nums[j]);
 
