@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2059-minimum-operations-to-convert-number](https://github.com/piyusdev2006/problem_solving/tree/master/2059-minimum-operations-to-convert-number) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/piyusdev2006/problem_solving/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/piyusdev2006/problem_solving/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/piyusdev2006/problem_solving/tree/master/2104-sum-of-subarray-ranges) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/piyusdev2006/problem_solving/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2206-divide-array-into-equal-pairs](https://github.com/piyusdev2006/problem_solving/tree/master/2206-divide-array-into-equal-pairs) |
 | [2256-minimum-average-difference](https://github.com/piyusdev2006/problem_solving/tree/master/2256-minimum-average-difference) |
@@ -451,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/piyusdev2006/problem_solving/tree/master/0143-reorder-list) |
 | [0445-add-two-numbers-ii](https://github.com/piyusdev2006/problem_solving/tree/master/0445-add-two-numbers-ii) |
 | [1096-brace-expansion-ii](https://github.com/piyusdev2006/problem_solving/tree/master/1096-brace-expansion-ii) |
+| [2104-sum-of-subarray-ranges](https://github.com/piyusdev2006/problem_solving/tree/master/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/piyusdev2006/problem_solving/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Memoization
 |  |
@@ -665,4 +667,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/piyusdev2006/problem_solving/tree/master/0387-first-unique-character-in-a-string) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/piyusdev2006/problem_solving/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
