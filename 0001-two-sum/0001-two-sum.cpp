@@ -4,15 +4,17 @@ public:
         unordered_map<int, int>mp;
 
         for(int i = 0; i < nums.size(); i++){
-            int current = nums[i];
-            int needed = target - current;
+            int curr = nums[i];
+
+            int needed = target - curr;
 
             if(mp.find(needed) != mp.end()){
-                return {mp[needed] , i};
+                return {mp[needed], i};
             }
 
-            mp[current] = i;
+            mp[curr] = i;
         }
-        return {-1, -1};
+
+        return {};
     }
 };
