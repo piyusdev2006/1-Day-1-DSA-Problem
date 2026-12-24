@@ -282,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/piyusdev2006/problem_solving/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/piyusdev2006/problem_solving/tree/master/0189-rotate-array) |
 | [0258-add-digits](https://github.com/piyusdev2006/problem_solving/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/piyusdev2006/problem_solving/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/piyusdev2006/problem_solving/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/piyusdev2006/problem_solving/tree/master/0412-fizz-buzz) |
 | [0445-add-two-numbers-ii](https://github.com/piyusdev2006/problem_solving/tree/master/0445-add-two-numbers-ii) |
@@ -689,4 +690,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/piyusdev2006/problem_solving/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/piyusdev2006/problem_solving/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
