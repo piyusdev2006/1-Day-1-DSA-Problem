@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/piyusdev2006/problem_solving/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/piyusdev2006/problem_solving/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/piyusdev2006/problem_solving/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/piyusdev2006/problem_solving/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/piyusdev2006/problem_solving/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/piyusdev2006/problem_solving/tree/master/0213-house-robber-ii) |
 | [0229-majority-element-ii](https://github.com/piyusdev2006/problem_solving/tree/master/0229-majority-element-ii) |
@@ -283,6 +284,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/piyusdev2006/problem_solving/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/piyusdev2006/problem_solving/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/piyusdev2006/problem_solving/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/piyusdev2006/problem_solving/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/piyusdev2006/problem_solving/tree/master/0258-add-digits) |
 | [0319-bulb-switcher](https://github.com/piyusdev2006/problem_solving/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/piyusdev2006/problem_solving/tree/master/0367-valid-perfect-square) |
@@ -325,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/piyusdev2006/problem_solving/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/piyusdev2006/problem_solving/tree/master/0258-add-digits) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/piyusdev2006/problem_solving/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/piyusdev2006/problem_solving/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -497,6 +500,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/piyusdev2006/problem_solving/tree/master/0204-count-primes) |
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/piyusdev2006/problem_solving/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/piyusdev2006/problem_solving/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/piyusdev2006/problem_solving/tree/master/3483-unique-3-digit-even-numbers) |
@@ -697,4 +701,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/piyusdev2006/problem_solving/tree/master/0319-bulb-switcher) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/piyusdev2006/problem_solving/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/piyusdev2006/problem_solving/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/piyusdev2006/problem_solving/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
