@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/piyusdev2006/problem_solving/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/piyusdev2006/problem_solving/tree/master/0031-next-permutation) |
 | [0040-combination-sum-ii](https://github.com/piyusdev2006/problem_solving/tree/master/0040-combination-sum-ii) |
+| [0042-trapping-rain-water](https://github.com/piyusdev2006/problem_solving/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/piyusdev2006/problem_solving/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/piyusdev2006/problem_solving/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/piyusdev2006/problem_solving/tree/master/0053-maximum-subarray) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/piyusdev2006/problem_solving/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/piyusdev2006/problem_solving/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/piyusdev2006/problem_solving/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/piyusdev2006/problem_solving/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/piyusdev2006/problem_solving/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/piyusdev2006/problem_solving/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/piyusdev2006/problem_solving/tree/master/0125-valid-palindrome) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/piyusdev2006/problem_solving/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/piyusdev2006/problem_solving/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/piyusdev2006/problem_solving/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/piyusdev2006/problem_solving/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/piyusdev2006/problem_solving/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/piyusdev2006/problem_solving/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/piyusdev2006/problem_solving/tree/master/0070-climbing-stairs) |
@@ -483,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/piyusdev2006/problem_solving/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/piyusdev2006/problem_solving/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/piyusdev2006/problem_solving/tree/master/0143-reorder-list) |
 | [0445-add-two-numbers-ii](https://github.com/piyusdev2006/problem_solving/tree/master/0445-add-two-numbers-ii) |
 | [1096-brace-expansion-ii](https://github.com/piyusdev2006/problem_solving/tree/master/1096-brace-expansion-ii) |
@@ -712,6 +716,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/piyusdev2006/problem_solving/tree/master/0042-trapping-rain-water) |
 | [2104-sum-of-subarray-ranges](https://github.com/piyusdev2006/problem_solving/tree/master/2104-sum-of-subarray-ranges) |
 ## Brainteaser
 |  |
