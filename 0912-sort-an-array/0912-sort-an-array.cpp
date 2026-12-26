@@ -11,7 +11,7 @@ public:
         // Compare both sorted halves
         while(left <= mid && right <= high){
 
-            if(nums[left] < nums[right]){
+            if(nums[left] <= nums[right]){
                 temp.push_back(nums[left]);
                 left++;
             }
