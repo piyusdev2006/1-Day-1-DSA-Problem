@@ -576,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/piyusdev2006/problem_solving/tree/master/0075-sort-colors) |
 | [0976-largest-perimeter-triangle](https://github.com/piyusdev2006/problem_solving/tree/master/0976-largest-perimeter-triangle) |
 ## Polygons
 |  |
@@ -739,4 +740,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0705-design-hashset](https://github.com/piyusdev2006/problem_solving/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/piyusdev2006/problem_solving/tree/master/0706-design-hashmap) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/piyusdev2006/problem_solving/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
